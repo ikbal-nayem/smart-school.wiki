@@ -10,6 +10,6 @@
 * Teachers
   * Add
   * Details
-    * Update
+    * [Update](https://github.com/ikbal-nayem/smart-school/wiki/teacher-update)
 * Staffs
 * Gardian
