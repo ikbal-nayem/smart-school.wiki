@@ -1,0 +1,61 @@
+## Student Details
+
+URL = http://localhost:8000/api/account/student/<username>/
+
+Request type = `GET`
+
+API model ,
+
+```JSON
+{
+    "username": "user1",
+    "first_name": "<student-firstname>",
+    "last_name": "<student-lastname>",
+    "account_type": "student",
+    "is_left": false,
+    "student_personal_info": {
+        "gardian": {
+            "name": "<Gardian-Name>",
+            "username": "<gardian-username>",
+            "phone_numbers": []
+        },
+        "gender": "male",
+        "dob": null,
+        "religion": "Islam",
+        "blood_group": "B+",
+        "admitted_at": null,
+        "address": "Dakkhin-khan",
+        "email": "ikbal@gmail.com"
+    },
+    "academic_info": {
+        "class_list": [
+            "ix"
+        ],
+        "session_list": [
+            2020
+        ],
+        "class_info": [
+            {
+                "id": 1,
+                "shift": "Morning",
+                "class_code": "ix",
+                "group": "Science",
+                "section": "section_id",
+                "roll": 10,
+                "session": 2020,
+                "class_id": 1
+            }
+        ]
+    },
+    "pictures": {
+        "profile": "http://localhost:8000/media/pictures/profile/default.png",
+        "thumbnail": "http://localhost:8000/media/CACHE/images/pictures/profile/default/4d6b4de50c2731b4514caba817e429c4.jpg"
+    },
+    "phone_numbers": [
+        {
+            "id": 2,
+            "number": "123"
+        }
+    ]
+}
+```
