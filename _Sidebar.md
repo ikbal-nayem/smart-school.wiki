@@ -1,7 +1,5 @@
 ## Features
 
-***
-
 * Students
   * Add
   * Details
