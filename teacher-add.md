@@ -8,7 +8,6 @@ POST data model,
     "first_name": "Itsme",
     "last_name": "Uknow",
     "account_type": "teacher",
-    "is_left": false,
     "teacher_personal_info": {
         "degree": null,
         "gender": "male",
