@@ -1,7 +1,3 @@
-### Student List
-
-***
-
 URL = http://localhost:8000/api/account/student/
 
 Request Type = `GET`
