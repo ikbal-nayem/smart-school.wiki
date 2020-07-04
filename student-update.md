@@ -8,7 +8,7 @@ PUT request model,
     "first_name": "<new-first-name>",
     "last_name": "<new-last-name>",
     "student_personal_info": {
-        "gardian": <gardian-username>,
+        "gardian": "<gardian-username>",
         "gender": "male",
         "dob": null,
         "religion": "Islam",
