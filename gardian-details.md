@@ -1,4 +1,5 @@
-URL = 
+URL = http://localhost:8000/api/account/gardian/(username)/
+
 Request Type = `GET`
 
 API Example,
