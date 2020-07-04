@@ -5,7 +5,6 @@
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/student-details)
     * Search
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/student-update)
-  * Search/Filter
 * [**Teacher**](https://github.com/ikbal-nayem/smart-school/wiki/teacher-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/teacher-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/teacher-details)
