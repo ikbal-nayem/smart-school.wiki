@@ -1,0 +1,26 @@
+URL = http://localhost:8000/api/account/gardian/add/
+
+Request Type = `POST`
+
+POST data model,
+```JSON
+{
+    "first_name": "Test",
+    "last_name": "Gardian",
+    "account_type": "gardian",
+    "gardian_personal_info": {
+        "occupation": null,
+        "gender": "female",
+        "dob": null,
+        "religion": null,
+        "address": null,
+        "email": "tg1@gmail.com",
+        "facebook_url": null
+    },
+    "phone_numbers": [
+        {
+            "number": 123
+        }
+    ]
+}
+```
