@@ -1,4 +1,4 @@
-URL = http://localhost:8000/api/account/teacher/<username>/
+URL = http://localhost:8000/api/account/teacher/(username)/
 
 Request type = `GET`
 
