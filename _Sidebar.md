@@ -3,7 +3,6 @@
 * [**Student**](https://github.com/ikbal-nayem/smart-school/wiki/student-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/student-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/student-details)
-    * Search
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/student-update)
 * [**Teacher**](https://github.com/ikbal-nayem/smart-school/wiki/teacher-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/teacher-add)
