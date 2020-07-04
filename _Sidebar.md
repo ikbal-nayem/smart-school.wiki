@@ -1,6 +1,6 @@
 ## Features
 
-* [Student](https://github.com/ikbal-nayem/smart-school/wiki/student-list)
+* [**Student**](https://github.com/ikbal-nayem/smart-school/wiki/student-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/student-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/student-details)
     * Search
