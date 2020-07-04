@@ -1,6 +1,6 @@
-URL = 
+URL = http://localhost:8000/api/account/gardian/(username)/
 
-Request Type = 
+Request Type = `PUT`
 
 PUT data model,
 ```JSON
