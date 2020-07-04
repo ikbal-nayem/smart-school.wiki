@@ -6,15 +6,15 @@
     * Search
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/student-update)
   * Search/Filter
-
 * [**Teacher**](https://github.com/ikbal-nayem/smart-school/wiki/teacher-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/teacher-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/teacher-details)
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/teacher-update)
-
 * [**Staff**](https://github.com/ikbal-nayem/smart-school/wiki/staff-list)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/staff-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/staff-details)
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/staff-update)
-
-* Gardian
+* [**Gardian**](https://github.com/ikbal-nayem/smart-school/wiki/gardian-list)
+  * [Add](https://github.com/ikbal-nayem/smart-school/wiki/gardian-add)
+  * [Details](https://github.com/ikbal-nayem/smart-school/wiki/gardian-details)
+    * [Update](https://github.com/ikbal-nayem/smart-school/wiki/gardian-update)
