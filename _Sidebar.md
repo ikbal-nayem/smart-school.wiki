@@ -5,9 +5,9 @@
   * Details
     * Search
     * Update
-    * [Retrieve Data](https://github.com/ikbal-nayem/smart-school/wiki/student-detail)
+    * [Retrieve Data](https://github.com/ikbal-nayem/smart-school/wiki/student-details)
   * Search/Filter
-* Teachers
+* [Teacher](https://github.com/ikbal-nayem/smart-school/wiki/teacher-details)
   * [Add](https://github.com/ikbal-nayem/smart-school/wiki/add-teacher)
   * Details
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/teacher-update)
