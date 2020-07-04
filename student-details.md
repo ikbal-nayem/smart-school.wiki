@@ -29,10 +29,10 @@ API model ,
     },
     "academic_info": {
         "class_list": [
-            "ix"
+            "viii", "ix"
         ],
         "session_list": [
-            2020
+            2019, 2020
         ],
         "class_info": [
             {
@@ -59,3 +59,7 @@ API model ,
     ]
 }
 ```
+
+**Note :** This URL will give student recent class `class_info` , To get specific class information (if student have),
+
+URL = http://localhost:8000/api/account/student/<username>/?class=viii
