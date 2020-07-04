@@ -20,8 +20,8 @@ PUT request model,
     "academic_info": {
         "id": 3,
         "shift": "Morning",
-        "class_code": "ix",
-        "group": "Science",
+        "class_code": "viii",
+        "group": null,
         "section": "B",
         "roll": 45,
         "session": 2020
@@ -49,6 +49,21 @@ PUT request model,
         "admitted_at": null,
         "address": "Comilla",
         "email": "sohel@gmail.com"
+    }
+}
+```
+
+### _Add into new class_
+To add student in a new class pass the `academic_info` without `id` such as,
+```JSON
+{
+    "academic_info": {
+        "shift": "Morning",
+        "class_code": "ix",
+        "group": "Science",
+        "section": "A",
+        "roll": 20,
+        "session": 2021
     }
 }
 ```
