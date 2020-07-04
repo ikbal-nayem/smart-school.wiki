@@ -1,10 +1,10 @@
 ## Features
 
 * [Student](https://github.com/ikbal-nayem/smart-school/wiki/student-list)
-  * Add
+  * [Add](https://github.com/ikbal-nayem/smart-school/wiki/student-add)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/student-details)
     * Search
-    * Update
+    * [Update](https://github.com/ikbal-nayem/smart-school/wiki/student-update)
   * Search/Filter
 
 * [Teacher](https://github.com/ikbal-nayem/smart-school/wiki/teacher-list)
