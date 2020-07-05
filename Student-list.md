@@ -67,3 +67,6 @@ API model ,
     }
 ]
 ```
+By default the URL gives recent year student list, To get previous year students list specify the `year` after the link as a query. For example,
+
+URL = http://localhost:8000/api/account/student/?year=2019
