@@ -9,13 +9,14 @@ POST data model,
     "last_name": "Student",
     "account_type": "student",
     "student_personal_info": {
-        "gender": "male",
-        "dob": null,
-        "religion": "Muslim",
-        "blood_group": null,
-        "admitted_at": null,
-        "address": null,
-        "email": "test@gmail.com"
+        "gardian": "<gardian-username>",
+        "gender": "",
+        "dob": "",
+        "religion": "",
+        "blood_group": "",
+        "admitted_at": "",
+        "address": "",
+        "email": "test@email.com"
     },
     "academic_info": {
         "shift": "Morning",
@@ -35,3 +36,4 @@ POST data model,
     },
 }
 ```
+**Note :** `first_name`, `last_name` and `account_type` are require fields. If `academic_info` provides during adding student then each fields of it are require except `group`. Unless skip the full part and update the `academic_info` later.
