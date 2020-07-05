@@ -67,3 +67,20 @@ To add student in a new class pass the `academic_info` without `id` such as,
     }
 }
 ```
+
+***
+### leave information
+
+URL = http://localhost:8000/api/account/student/(username)/leave/
+
+Request Type = `POST`, `GET`
+
+API get data model,
+```JSON
+{
+    "is_left": false,
+    "discription": "Reason of leave",
+    "date": "2020-07-05"
+}
+
+POST data would be in the same format, that will update the leave information.
