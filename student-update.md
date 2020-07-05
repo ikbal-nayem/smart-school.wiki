@@ -79,7 +79,7 @@ API get data model,
 ```JSON
 {
     "is_left": false,
-    "discription": "Reason of leave",
+    "description": "Reason of leave",
     "date": "2020-07-05"
 }
 
