@@ -15,17 +15,23 @@ API model ,
     "is_left": false,
     "student_personal_info": {
         "gardian": {
-            "name": "<Gardian-Name>",
-            "username": "<gardian-username>",
-            "phone_numbers": []
+            "name": "<gardian-full_name>",
+            "username": "<username>",
+            "phone_numbers": [
+                {
+                    "id": 5,
+                    "number": "123"
+                }
+            ],
+            "email": "example@email.com"
         },
         "gender": "male",
         "dob": null,
         "religion": "Islam",
         "blood_group": "B+",
         "admitted_at": null,
-        "address": "Dakkhin-khan",
-        "email": "ikbal@gmail.com"
+        "address": "",
+        "email": "example@email.com"
     },
     "academic_info": {
         "class_list": [
@@ -40,7 +46,7 @@ API model ,
                 "shift": "Morning",
                 "class_code": "ix",
                 "group": "Science",
-                "section": "section_id",
+                "section": "A",
                 "roll": 10,
                 "session": 2020,
                 "class_id": 1
