@@ -9,11 +9,11 @@ PUT request model,
     "last_name": "<new-last-name>",
     "student_personal_info": {
         "gardian": "<gardian-username>",
-        "gender": "male",
-        "dob": null,
-        "religion": "Islam",
+        "gender": "",
+        "dob": "",
+        "religion": "",
         "blood_group": "O+",
-        "admitted_at": null,
+        "admitted_at": "",
         "address": "<new-address>",
         "email": "<new-email>"
     },
@@ -31,7 +31,6 @@ PUT request model,
     },
     "phone_numbers": [
         {
-            "id": 11,
             "number": "123"
         }
     ]
@@ -42,12 +41,12 @@ PUT request model,
 ```JSON
 {
 "student_personal_info": {
-        "gardian": "<gardina-username>"
-        "gender": "male",
-        "dob": null,
-        "religion": null,
+        "gardian": "<gardina-username>",
+        "gender": "",
+        "dob": "",
+        "religion": "",
         "blood_group": "A+",
-        "admitted_at": null,
+        "admitted_at": "",
         "address": "Somewhere",
         "email": "example@email.com"
     }
