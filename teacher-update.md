@@ -1,7 +1,8 @@
+URL = http://localhost:8000/api/account/student/(username)/
 
+Request Type = `PUT`
 
-
-API model,
+PUT request model,
 ```JSON
 {
     "first_name": "Moklesur",
@@ -29,3 +30,19 @@ API model,
     "phone_numbers": []
 }
 ```
+***
+### leave information
+
+URL = http://localhost:8000/api/account/student/(username)/leave/
+
+Request Type = `POST`, `GET`
+
+API get data model,
+```JSON
+{
+    "is_left": false,
+    "description": "Reason of leave",
+    "date": "2020-07-05"
+}
+
+POST data would be in the same format, that will update the leave information.
