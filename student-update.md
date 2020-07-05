@@ -41,14 +41,15 @@ PUT request model,
 **Note :** Partial Updates are also allow. For Example:
 ```JSON
 {
-    "student_personal_info": {
+"student_personal_info": {
+        "gardian": "<gardina-username>"
         "gender": "male",
         "dob": null,
-        "religion": "Islam",
-        "blood_group": "O+",
+        "religion": null,
+        "blood_group": "A+",
         "admitted_at": null,
-        "address": "Comilla",
-        "email": "sohel@gmail.com"
+        "address": "Somewhere",
+        "email": "example@email.com"
     }
 }
 ```
