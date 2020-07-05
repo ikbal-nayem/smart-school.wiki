@@ -9,7 +9,7 @@ PUT request model,
     "last_name": "<new-last-name>",
     "student_personal_info": {
         "gardian": "<gardian-username>",
-        "gender": "",
+        "gender": null,
         "dob": "",
         "religion": "",
         "blood_group": "O+",
