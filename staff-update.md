@@ -27,3 +27,19 @@ PUT data model,
     "phone_numbers": []
 }
 ```
+***
+### leave information
+
+URL = http://localhost:8000/api/account/staff/(username)/leave/
+
+Request Type = `POST`, `GET`
+
+API get data model,
+```JSON
+{
+    "is_left": false,
+    "discription": "Reason of leave",
+    "date": "2020-07-05"
+}
+
+POST data would be in the same format, that will update the leave information.
