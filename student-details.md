@@ -66,6 +66,8 @@ API model ,
 }
 ```
 
-**Note :** This URL will give student recent class `class_info` , To get specific class information (if student have),
+`class_list` and `session_list` of `academic_info` specifies _student class record_ and _session record_ the database have.
 
-URL = http://localhost:8000/api/account/student/<username>/?class=viii
+To get the specific class record set a query after the URL,
+
+URL = http://localhost:8000/api/account/student/(username)/?class=viii
