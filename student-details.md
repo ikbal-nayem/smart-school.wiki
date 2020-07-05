@@ -67,6 +67,7 @@ API model ,
 ```
 
 `class_list` and `session_list` of `academic_info` specifies _student class record_ and _session record_ the database have.
+And `class_info` gives the immediate class information of the student. 
 
 To get the specific class record set a query after the URL,
 
