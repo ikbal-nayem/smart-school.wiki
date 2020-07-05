@@ -1,4 +1,4 @@
-URL = 
+URL = http://localhost:8000/api/account/gardian/(ussername)/
 
 Request Type = `PUT`
 
