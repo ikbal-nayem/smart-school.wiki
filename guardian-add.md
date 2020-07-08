@@ -1,4 +1,4 @@
-URL = http://localhost:8000/api/account/gardian/add/
+URL = http://localhost:8000/api/account/guardian/add/
 
 Request Type = `POST`
 
@@ -6,9 +6,9 @@ POST data model,
 ```JSON
 {
     "first_name": "Test",
-    "last_name": "Gardian",
-    "account_type": "gardian",
-    "gardian_personal_info": {
+    "last_name": "Guardian",
+    "account_type": "guardian",
+    "guardian_personal_info": {
         "occupation": null,
         "gender": "female",
         "dob": null,
