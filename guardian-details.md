@@ -1,21 +1,21 @@
-URL = http://localhost:8000/api/account/gardian/(username)/
+URL = http://localhost:8000/api/account/guardian/(username)/
 
 Request Type = `GET`
 
 API Example,
 ```JSON
 {
-    "username": "testgardian",
+    "username": "testguardian",
     "first_name": "Test",
-    "last_name": "Gardian",
-    "account_type": "gardian",
-    "gardian_personal_info": {
+    "last_name": "Guardian",
+    "account_type": "guardian",
+    "guardian_personal_info": {
         "occupation": null,
         "gender": "female",
         "dob": null,
         "religion": null,
         "address": null,
-        "email": "testgardian@gmail.com",
+        "email": "testguardian@gmail.com",
         "facebook_url": null
     },
     "academic_info": {
