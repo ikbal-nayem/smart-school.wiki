@@ -20,6 +20,5 @@
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/guardian-details)
     * [Update](https://github.com/ikbal-nayem/smart-school/wiki/guardian-update)
   * [Delete](https://github.com/ikbal-nayem/smart-school/wiki/guardian-delete)
-
 * [**Class**](https://github.com/ikbal-nayem/smart-school/wiki/Class-list)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/Class-details)
