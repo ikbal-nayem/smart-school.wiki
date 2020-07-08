@@ -1,4 +1,4 @@
-URL = http://localhost:8000/api/account/gardian/(username)/
+URL = http://localhost:8000/api/account/guardian/(username)/
 
 Request Type = `PUT`
 
@@ -6,15 +6,15 @@ PUT data model,
 ```JSON
 {
     "first_name": "Test",
-    "last_name": "Gardian",
-    "account_type": "gardian",
-    "gardian_personal_info": {
+    "last_name": "Guardian",
+    "account_type": "guardian",
+    "guardian_personal_info": {
         "occupation": null,
         "gender": null,
         "dob": null,
         "religion": null,
         "address": null,
-        "email": "testgardian@email.com",
+        "email": "testguardian@email.com",
         "facebook_url": ""
     },
     "phone_numbers": [
@@ -30,7 +30,7 @@ PUT data model,
 ***
 ### leave information
 
-URL = http://localhost:8000/api/account/gardian/(username)/leave/
+URL = http://localhost:8000/api/account/guardian/(username)/leave/
 
 Request Type = `POST`, `GET`
 
