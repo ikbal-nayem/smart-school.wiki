@@ -35,10 +35,10 @@ API model ,
     },
     "academic_info": {
         "class_list": [
-            "viii", "ix"
+            "ix", "viii"
         ],
         "session_list": [
-            2019, 2020
+            2020, 2019
         ],
         "class_info": [
             {
