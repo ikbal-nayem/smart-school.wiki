@@ -9,7 +9,7 @@ POST data model,
     "last_name": "Student",
     "account_type": "student",
     "student_personal_info": {
-        "gardian": "<gardian-username>",
+        "guardian": "<guardian-username>",
         "gender": "",
         "dob": "",
         "religion": "",
