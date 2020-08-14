@@ -1,6 +1,6 @@
 ## Student Details
 
-URL = http://localhost:8000/api/account/student/<username>/
+URL = http://localhost:8000/api/account/student/(username)/
 
 Request type = `GET`
 
