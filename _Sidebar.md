@@ -22,3 +22,4 @@
   * [Delete](https://github.com/ikbal-nayem/smart-school/wiki/guardian-delete)
 * [**Class**](https://github.com/ikbal-nayem/smart-school/wiki/Class-list)
   * [Details](https://github.com/ikbal-nayem/smart-school/wiki/Class-details)
+  * [Student Form Info](https://github.com/ikbal-nayem/smart-school/wiki/Student-form-info)
