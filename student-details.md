@@ -17,6 +17,7 @@ API model ,
         "gardian": {
             "name": "<gardian-full_name>",
             "username": "<username>",
+            "gender": null,
             "phone_numbers": [
                 {
                     "id": 5,
